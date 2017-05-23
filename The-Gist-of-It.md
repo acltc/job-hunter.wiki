@@ -6,4 +6,7 @@
 2. Materialize CSS is used for the front-end framework/styling.
   - [materialize css homepage](http://materializecss.com/)
   - [materialize sass gem](https://github.com/mkhairi/materialize-sass)
+3. JQuery Validation for client-side validation
+  - [JQuery Validation Gem](https://github.com/meowsus/jquery-validation-rails)
+  - [JQuery Validation Plug-in Docs](https://jqueryvalidation.org/)
 
