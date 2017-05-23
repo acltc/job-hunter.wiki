@@ -2,7 +2,6 @@
 
 ## Dependencies
 
-
 1. Devise. There was a bug with Devise and Rails 5.1 at when I installed Devise, so I had to point the gem to devise master: `gem 'devise', git: 'https://github.com/plataformatec/devise.git', branch: 'master'`
 2. Materialize CSS is used for the front-end framework/styling.
   - [materialize css homepage](http://materializecss.com/)
