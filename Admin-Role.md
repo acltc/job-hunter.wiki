@@ -3,7 +3,7 @@ Admins have a few additional views and enhanced capabilities.
 2. They can see an index page of all of the interviews that users have scheduled. With apologies to Roy T. Fielding, there is a non-restful action in the controller for displaying all interviews:
 
 ```Ruby
-    def interviews
-      @interviews = Lead.where(interview_set: true)
-    end
+def interviews
+  @interviews = Lead.where(interview_set: true)
+end
 ```
