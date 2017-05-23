@@ -15,3 +15,5 @@ def job_offers
   @job_offers = Lead.where(job_offer: true)
 end
 ```
+
+4. Admins can also view all users information and see all of the leads created for all users.
