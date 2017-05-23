@@ -16,4 +16,4 @@ def job_offers
 end
 ```
 
-4. Admins can also view all users information and see all of the leads created for all users.
+4. Admins can also view all user information and see all of the leads created by every user.
