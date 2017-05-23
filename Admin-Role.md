@@ -12,6 +12,6 @@ end
 
 ```ruby
 def job_offers
-    @job_offers = Lead.where(job_offer: true)
+  @job_offers = Lead.where(job_offer: true)
 end
 ```
