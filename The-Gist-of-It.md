@@ -1,4 +1,5 @@
-# Welcome to the job-hunter wiki! This is a Rails 5.1 app that was created with Vue by running `rails new myapp --webpack=vue`.
+# Welcome to the job-hunter wiki! 
+This is a Rails 5.1 app that was created with Vue by running `rails new myapp --webpack=vue`.
 
 ## Dependencies
 
